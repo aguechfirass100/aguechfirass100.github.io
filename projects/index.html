@@ -149,16 +149,16 @@
 
           <article class="project-card">
             <a href="/work/ddos-detection/" aria-label="Read the DDoS detection case study">
-              <div class="project-media"><img src="/assets/img/ddos/detection-overview.svg" alt="DDoS detection flow and class-aware evaluation summary" width="1200" height="630" loading="lazy"></div>
+              <div class="project-media"><img src="/assets/img/ddos/detection-overview.svg" alt="Confusion matrix highlighting 400 NetBIOS flows classified as DNS" width="1200" height="630" loading="lazy"></div>
               <div class="project-body">
-                <p class="project-status">Research · CIC-DDoS2019</p>
+                <p class="project-status">ESPRIT Research Lab · CIC-DDoS2019</p>
                 <h3 class="project-title">DDoS Detection</h3>
-                <p class="project-summary">A flow-feature transformer for 12-class DDoS detection, evaluated class by class instead of hiding weak classes behind aggregate accuracy.</p>
+                <p class="project-summary">I trained transformers to classify network traffic and used SHAP to investigate why the models made confident mistakes.</p>
                 <ul class="project-points">
-                  <li>95.26% accuracy and 0.95 macro-F1 on a balanced 14,400-flow holdout.</li>
-                  <li>NetBIOS recall was 0.65; the confusion matrix is public.</li>
+                  <li>95.26% accuracy across 12 classes on 14,400 test flows.</li>
+                  <li>400 of 683 errors came from confusing NetBIOS with DNS.</li>
                 </ul>
-                <div class="project-footer"><ul class="tags" aria-label="Technologies"><li class="tag">PyTorch</li><li class="tag">Transformers</li><li class="tag">Security</li></ul><span class="text-link">Read case study <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+                <div class="project-footer"><ul class="tags" aria-label="Technologies"><li class="tag">PyTorch</li><li class="tag">Transformers</li><li class="tag">SHAP</li></ul><span class="text-link">Read case study <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
               </div>
             </a>
           </article>
